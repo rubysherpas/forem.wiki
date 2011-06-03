@@ -1,0 +1,1 @@
+Forem has support for theming built right in. 
