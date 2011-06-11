@@ -6,16 +6,14 @@ module Forem
   module Theme
     module Base
       class Engine < Rails::Engine
-        Forem::Engine.theme = :base
+        Forem.theme = :base
       end
     end
   end
 end
 ```
 
-The `forem` gem must first be required so that the `Forem::Engine` class is loaded. By defining an engine like this, the hooks to the assets in this engine are created and so stylesheets, JavaScript files and images will be able to be included by either the forem engine itself or its host application.
-
-The stylesheet for thi
+The `forem` gem must first be required so that the `Forem` module is loaded and has a `theme=` method defined on it. By defining an engine like this, the hooks to the assets in this engine are created and so stylesheets, JavaScript files and images will be able to be included by either the forem engine itself or its host application.
 
 To then apply the styling of this theme to your application you must place this line in your `app/views/layouts/application.html.erb` file:
 
