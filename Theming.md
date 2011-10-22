@@ -15,10 +15,12 @@ end
 
 The `forem` gem must first be required so that the `Forem` module is loaded and has a `theme=` method defined on it. By defining an engine like this, the hooks to the assets in this engine are created and so stylesheets, JavaScript files and images will be able to be included by either the forem engine itself or its host application.
 
-To then apply the styling of this theme to your application you must place this line in your `app/views/layouts/application.html.erb` file:
+To then apply the styling of this theme to your application you can place this line in your CSS file:
 
-    <%= forem_theme_tag %>
+    *= require "forem/{theme}/style"
 
-This line will include the `app/assets/stylesheets/forem/base/style.css` file from the gem, which should either be a manifest file containing requires for other stylesheets so that Sprockets can read them, or a stylesheet itself.
+This line will include the `app/assets/stylesheets/forem/base/style.css` file from the gem, which should either be a manifest file containing requires for other stylesheets so that Sprockets can read them, or a stylesheet itself. Sprockets will process this.
 
-Image and JavaScript support is currently not implemented.
+If you'd rather just outright include the CSS file use `stylesheet_link_tag`:
+
+<%= stylesheet_link_tag "forem/{theme}/style" %>
