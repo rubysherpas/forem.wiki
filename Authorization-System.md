@@ -3,7 +3,23 @@ Forem uses [Ryan Bates' popular CanCan gem](https://github.com/ryanb/cancan/wiki
 To use Forem, you must have set the `Forem.user_class` setting in `config/initializers/forem.rb` (or any initializer file, the name doesn't matter) in your
 application. Once this is done, the `Forem::DefaultPermissions` module will be included into this class.
 
-This module defines default permissions for the users of your application, which consist solely of the ability to read forums at the moment. The methods that are
+In addition to this, Forem also comes with its own `Ability` class, which provides the foundations for the permissions system. You may override this in your own
+application if you see fit, and Forem will automatically know how to define the permissions correctly.
+
+# Usage
+
+If you wish to override any of Forem's permission methods to operate in a different manner, simply override the method in the class that `Forem.user_class` is set to.
+In this example, we show how you would re-define it to query a `permissions` association on instances of this class to determine permissions:
+
+```ruby
+def can_read_forem_forums?
+  user.permissions.exists?(:object => forum, :action => :read)
+end
+```
+
+# Forem::DefaultPermissions
+
+The `Forem::DefaultPermissions` module defines default permissions for the users of your application, which consist solely of the ability to read forums at the moment. The methods that are
 defined on your user class are these:
 
 ## can\_read\_forem\_forums?
