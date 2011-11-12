@@ -6,13 +6,13 @@ application. Once this is done, the `Forem::DefaultPermissions` module will be i
 This module defines default permissions for the users of your application, which consist solely of the ability to read forums at the moment. The methods that are
 defined on your user class are these:
 
-### `can_read_forem_forums?`
+### can\_read\_forem\_forums?
 
 **Default: `true`**
 
 Determines if the user can read any forums at all. If they cannot, they will not be able to access *any* forums.
 
-### `can_read_forem_forum?(forum)`
+### `can\_read\_forem\_forum?(forum)`
 
 **Default:: `true`**
 
