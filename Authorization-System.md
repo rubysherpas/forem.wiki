@@ -14,7 +14,7 @@ Determines if the user can read any forums at all. If they cannot, they will not
 
 ## can\_read\_forem\_forum?(forum)
 
-**Default:: `true`**
+**Default: `true`**
 
 Determines if the user can read the specified forum. If they cannot, they are denied access to this forum when they attempt to visit it and it will not appear on any
 forum listing.
