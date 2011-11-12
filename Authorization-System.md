@@ -1,7 +1,7 @@
 Forem uses [Ryan Bates' popular CanCan gem](https://github.com/ryanb/cancan/wiki/defining-abilities) for defining a solid authorization API for the forum system.
 
 To use Forem, you must have set the `Forem.user_class` setting in `config/initializers/forem.rb` (or any initializer file, the name doesn't matter) in your
-application. Once this is done, the `Forem::DefaultPermissions` module will be included into this class`.
+application. Once this is done, the `Forem::DefaultPermissions` module will be included into this class.
 
 This module defines default permissions for the users of your application, which consist solely of the ability to read forums at the moment. The methods that are
 defined on your user class are these:
