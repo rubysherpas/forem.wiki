@@ -1,3 +1,20 @@
+# Theming
+
+## Available themes
+
+
+Here are some other themes you can use:
+
+Blue links, black headers:
+
+    gem 'forem-theme-twist', :git => "git://github.com/radar/forem-theme-twist.git"
+
+Brown links, orange headers and posts body:
+
+    gem 'forem-theme-orange', :git => "git://github.com/radar/forem-theme-orange.git"
+
+## Building your own theme
+
 Forem has support for theming built right in. To apply a theme to the forem engine you must first install a Forem theme gem such as [[http://github.com/radar/forem-theme-base]]. These gems must be set up like a Rails engine, like this:
 
 ```ruby
