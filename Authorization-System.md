@@ -52,3 +52,9 @@ Determines if the user can create a topic within this forum. If they cannot, the
 **Default: `true`**
 
 Determines if the user can reply to the given topic.
+
+## can\_edit\_forem\_posts?(forum)
+
+**Default: `true`**
+
+Allows a user to edit their own posts within the given forum.
