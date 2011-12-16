@@ -6,6 +6,8 @@ To specify the class that represents users in your system, use the `user_class` 
 
     Forem.user_class = User
 
+The user class should respond to 'to_s' for the user's name, and 'email' for use by Gravatar.
+
 ## Theme
 
 For information on theming, please [see the "Theming" page](https://github.com/radar/forem/wiki/Theming)
