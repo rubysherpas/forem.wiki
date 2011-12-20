@@ -8,7 +8,7 @@ To specify the class that represents users in your system, use the `user_class` 
 
 The user class's instances should respond to 'to_s' for the user's name, and 'email' for use by Gravatar. 
 
-NOTE: previously this option accepted a `Class` object, but that has been deprecated due to the issue explained in #88.
+NOTE: previously this option accepted a `Class` object, but that has been deprecated due to the issue explained in [#88](https://github.com/radar/forem/issues/88).
 
 ## Theme
 
