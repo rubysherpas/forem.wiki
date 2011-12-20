@@ -4,9 +4,11 @@ The configuration options for Forem are explained beneath. These usually live in
 
 To specify the class that represents users in your system, use the `user_class` option:
 
-    Forem.user_class = User
+    Forem.user_class = "User"
 
-The user class should respond to 'to_s' for the user's name, and 'email' for use by Gravatar.
+The user class's instances should respond to 'to_s' for the user's name, and 'email' for use by Gravatar. 
+
+NOTE: previously this option accepted a `Class` object, but that has been deprecated due to the issue explained in #88.
 
 ## Theme
 
