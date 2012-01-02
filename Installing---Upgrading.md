@@ -1,3 +1,5 @@
+# Installing
+
 Installing Forem is easy.
 
 ## Specify Gem dependencies
@@ -80,3 +82,15 @@ Alternatively, require the stylesheet using `stylesheet_link_tag`:
 This will require you to have the Asset Pipeline feature *enabled* within your application, which is the default for Rails 3.1 applications.
 
 [You can read more about Theming here](https://github.com/radar/forem/wiki/Theming).
+
+# Upgrading
+
+If you are running an old version of forem, you can upgrade to a newer version by updating your Gemfile, copying migrations, and migrating the database:
+
+1. Update your Gemfile.
+
+If you are version-locked, be sure to change the version number to the latest release, and then run `bundle`.
+
+2. Copy the new migrations over and run them.
+
+Run `bundle exec rake railties:install:migrations FROM=forem` and then `bundle exec rake db:migrate`. In some situations, this might not be necessary; however, this will not overwrite any files, so it is a safe operation to run.
