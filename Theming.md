@@ -41,3 +41,17 @@ This line will include the `app/assets/stylesheets/forem/base/style.css` file fr
 If you'd rather just outright include the CSS file use `stylesheet_link_tag`, you may use the following line, replacing {theme} as above:
 
 <%= stylesheet_link_tag "forem/{theme}/style" %>
+
+## Mobile Compatibility
+
+[[http://github.com/radar/forem-theme-base]] includes an iPhone-compatible stylesheet that can be added on to provide a modicum of compatibility for mobile users. Follow the instructions above to include the base theme's `style.css` file, but additionally, add either:
+
+    *= require "forem/{theme}/iphone"
+
+in your CSS file, or
+
+```erb
+<%= stylesheet_link_tag "forem/base/iphone" %>
+```
+
+in your layout file as above.
