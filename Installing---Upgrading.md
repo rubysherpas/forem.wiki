@@ -1,6 +1,6 @@
 # Installing
 
-Installing Forem is easy.
+Installing Forem is easy. You just need a Rails 3.1 or 3.2 application.
 
 ## Specify Gem dependencies
 
