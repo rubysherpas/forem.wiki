@@ -10,6 +10,12 @@ The user class's instances should respond to 'to_s' for the user's name, and 'em
 
 NOTE: previously this option accepted a `Class` object, but that has been deprecated due to the issue explained in [#88](https://github.com/radar/forem/issues/88).
 
+## ActionMailer Config
+
+The mailer view templates don't have a 'request' object, so you need to specify a default host that it can use to generate the full url's for the emails. Something like this:
+
+config.action_mailer.default_url_options = { :host => "example.com" }
+
 ## Theme
 
 For information on theming, please [see the "Theming" page](https://github.com/radar/forem/wiki/Theming)
