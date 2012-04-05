@@ -34,7 +34,7 @@ Because Forem is a Rails engine, it doesn't work like typical forums do, where y
         <nav>
             <% if user_signed_in? %>
                 <%= link_to current_user.email, main_app.edit_user_registration_path %>
-                | <%= link_to "Sign out", main_app.destroy_user_session_path %>
+                | <%= link_to "Sign out", main_app.destroy_user_session_path, :method => :delete %>
                 <% if current_user.forem_admin %>
                     | <%= link_to "Administrate", forem.admin_root_url %>
                 <% end %>
