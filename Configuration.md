@@ -66,3 +66,13 @@ Passing an absolute URL to `.default_gravatar_image` or `.default_gravatar` is r
 #### More information
 
 More information about Gravatar can be found on [this page about Gravatar image requests.](http://en.gravatar.com/site/implement/images/)
+
+## Pagination
+Forem supports pagination via either the [will_paginate](https://github.com/mislav/will_paginate) or [kaminari](https://github.com/amatsuda/kaminari) gem. Providing you have one of these dependencies included in your Gemfile, Forem will proceed to paginate.
+
+Forem internally uses the kaminari methods to complete the pagination, however it aliases these methods to the relevant will_paginate methods if you choose to use that gem instead. This is done automatically for you within [this initializer](https://github.com/radar/forem/blob/master/config/initializers/will_paginate.rb).
+
+To configure how many items you want per pagination page, use the `Forem.per_page` method as below.
+
+    Forem.per_page = 100
+
