@@ -9,4 +9,6 @@ Run:
 
 If you're using Forem with Refinery then you will need to specify the `user_class` option like this:
 
-    Forem.user_class = Refinery::User
+```ruby
+Forem.user_class = Refinery::User
+```
