@@ -45,7 +45,7 @@ end
 
 The `Forem::DefaultPermissions` module defines default permissions for the users of your application, which consist solely of the ability to read forums at the moment (Radar: what do you mean here?). The methods that are defined on your user class are these:
 
-### can\_read\_forem\_category(category)?
+### can\_read\_forem\_category?(category)
 
 **Default: `true`**
 
@@ -63,7 +63,7 @@ Determines if the user can read any forums at all. If they cannot, they will not
 
 Determines if the user can read the specified forum. If they cannot, they are denied access to this forum when they attempt to visit it and it will not appear on any forum listing.
 
-### can\_create\_forem\_topics(forum)?
+### can\_create\_forem\_topics?(forum)
 
 **Default: `true`**
 
