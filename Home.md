@@ -7,7 +7,7 @@ Here's what we've written about it so far:
 * [Configuration](https://github.com/radar/forem/wiki/Configuration)
 * [Features](https://github.com/radar/forem/wiki/Features)
 * [Formatters](https://github.com/radar/forem/wiki/Formatters)
-* [Installing](https://github.com/radar/forem/wiki/Installing)
+* [Installing](https://github.com/radar/forem/wiki/Installing---Upgrading)
 * [Integration with RefineryCMS](https://github.com/radar/forem/wiki/Integration-with-RefineryCMS)
 * [Theming](https://github.com/radar/forem/wiki/Theming)
 * [Translations](https://github.com/radar/forem/wiki/Translations)
