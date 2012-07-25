@@ -2,12 +2,17 @@
 
 We currently have support for the following languages:
 
+* Brazillian (pt-BR)
+* Bulgarian
 * Chinese (zh-CN)
+* Dutch
 * English
-* French
+* Farsi (Persian)
+* German
 * Italian
 * Polish
 * Portuguese
 * Russian
+* Spanish
 
 Patches for new translations are very much welcome!
