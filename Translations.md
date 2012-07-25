@@ -9,4 +9,5 @@ We currently have support for the following languages:
 * Polish
 * Portuguese
 * Russian
+
 Patches for new translations are very much welcome!
