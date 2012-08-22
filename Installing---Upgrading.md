@@ -16,7 +16,9 @@ Run `rails g forem:install` and answer any questions that pop up. There's sensib
 You can make Forem's forum list the root path of your application by changing the route for Forem as follows and adding an additional line:
 
     mount Forem::Engine, :at => "/"
-    root :to => "forums#index"
+    root :to => "forem/forums#index"
+
+If you haven't already removed `public/index.html` within your Rails app, now would be a great time to do so.
 
 ### Options
 
