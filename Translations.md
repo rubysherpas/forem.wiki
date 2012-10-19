@@ -14,5 +14,6 @@ We currently have support for the following languages:
 * Portuguese
 * Russian
 * Spanish
+* Lithuanian
 
 Patches for new translations are very much welcome!
