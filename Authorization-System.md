@@ -41,6 +41,14 @@ def can_read_forem_forums?
 end
 ```
 
+If there is no signed-in user, `Forem::Ability` will initialize one with `Forem.user_class.new`. So to limit certain actions to signed-in users only, your permission method can check `new_record?` or `persisted?`:
+
+```ruby
+def can_create_forem_topics?(forum)
+  persisted?
+end
+```
+
 ## Forem::DefaultPermissions
 
 The `Forem::DefaultPermissions` module defines default permissions for the users of your application, which consist solely of the ability to read forums at the moment (Radar: what do you mean here?). The methods that are defined on your user class are these:
