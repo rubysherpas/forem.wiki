@@ -37,7 +37,7 @@ In this example, we show how you would re-define it to query a `permissions` ass
 
 ```ruby
 def can_read_forem_forums?
-  user.permissions.exists?(:object => forum, :action => :read)
+  permissions.exists?(:object => forum, :action => :read)
 end
 ```
 
