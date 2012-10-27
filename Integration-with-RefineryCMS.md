@@ -1,6 +1,6 @@
 ## Refinery CMS Integration
 
-Assuming you already have a Refinery-based application, and have created at least one admin user:
+Assuming you already have a [Refinery](https://github.com/refinery/refinerycms)-based application, and have created at least one admin user:
 
 1. Add `forem` to the Gemfile (see the [README](https://github.com/radar/forem/)), **after `refinerycms`**.
   * You don't need to add `kaminari` or `will_paginate`, because Refinery already requires `will_paginate`.
