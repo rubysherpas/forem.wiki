@@ -88,3 +88,15 @@ Determines if the user can reply to the given topic.
 **Default: `true`**
 
 Allows a user to edit their own posts within the given forum.
+
+## Advanced Customization
+
+To restrict *all* access to Forem (e.g., to make it a members-only feature of a larger application), create a decorator for `Forem::ApplicationController` that installs a `before_filter`. For example, in `app/decorators/controllers/forem/application_controller_decorator.rb`:
+
+```ruby
+Forem::ApplicationController.class_eval do
+  before_filter :authenticate_user!
+end
+```
+
+This example uses the default `authenticate_user!` filter provided by Devise; adapt for your own authentication system.
