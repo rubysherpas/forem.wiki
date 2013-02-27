@@ -42,6 +42,10 @@ If you'd rather just outright include the CSS file use `stylesheet_link_tag`, yo
 
 <%= stylesheet_link_tag "forem/{theme}/style" %>
 
+Important: the themes may interfere with your site's CSS, such as changing the font-family and font-color. If you'd rather not have this, you can take a theme as your base and use its CSS yourself. For example, here is the CSS for the "twist" theme:
+
+[https://github.com/radar/forem-theme-twist/blob/master/app/assets/stylesheets/forem/twist/style.css.scss](https://github.com/radar/forem-theme-twist/blob/master/app/assets/stylesheets/forem/twist/style.css.scss)
+
 ## Mobile Compatibility
 
 [[http://github.com/radar/forem-theme-base]] includes an iPhone-compatible stylesheet that can be added on to provide a modicum of compatibility for mobile users. Follow the instructions above to include the base theme's `style.css` file, but additionally, add either:
