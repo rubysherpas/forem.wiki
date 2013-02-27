@@ -51,7 +51,15 @@ By default Forem uses Gravatar for displaying avatar images for post authors. If
 
 ![default gravatar](http://www.gravatar.com/avatar/00000000000000000000000000000000)
 
-The behavior of the default image can be configured with two configuration options.
+The behavior of the avatar image can be configured with the following configuration options.
+
+### Custom avatars
+
+To use your own custom avatar rather than Gravatar, add the following to config/initializers/forem.rb:
+
+Forem.avatar_user_method = 'forem_avatar'
+
+Then ensure your User model has a forem_avatar method that returns the URL of its avatar image.
 
 ### Default gravatar theme
 
