@@ -4,7 +4,9 @@ Installing Forem is easy. You just need a Rails 3.1 or 3.2 application.
 
 ## Specify Gem dependencies
 
-    gem 'forem', :git => "git://github.com/radar/forem.git"
+```ruby
+gem 'forem', :github => 'radar/forem'
+```
 
 ## Run the installer
 
@@ -15,8 +17,10 @@ Run `rails g forem:install` and answer any questions that pop up. There's sensib
 
 You can make Forem's forum list the root path of your application by changing the route for Forem as follows and adding an additional line:
 
-    mount Forem::Engine, :at => "/"
-    root :to => "forem/forums#index"
+```ruby
+mount Forem::Engine, :at => "/"
+root :to => "forem/forums#index"
+```
 
 If you haven't already removed `public/index.html` within your Rails app, now would be a great time to do so.
 
@@ -32,20 +36,22 @@ The installer takes some options:
 
 Because Forem is a Rails engine, it doesn't work like typical forums do, where you have a pre-composed header with links to administration and logging in. This is up to you and depends on your authentication solution. On a basic Devise-powered installation, you can create a header with login and administration links like so:
 
-    <header>
-        <nav>
-            <% if user_signed_in? %>
-                <%= link_to current_user.email, main_app.edit_user_registration_path %>
-                | <%= link_to "Sign out", main_app.destroy_user_session_path, :method => :delete %>
-                <% if current_user.forem_admin %>
-                    | <%= link_to "Administrate", forem.admin_root_url %>
-                <% end %>
-            <% else %>
-                <%= link_to "Sign up", main_app.new_user_registration_path %>
-                | <%= link_to "Sign in", main_app.new_user_session_path %>
-            <% end %>
-        </nav>
-    </header>
+```erb
+<header>
+  <nav>
+    <% if user_signed_in? %>
+      <%= link_to current_user.email, main_app.edit_user_registration_path %>
+      | <%= link_to "Sign out", main_app.destroy_user_session_path, :method => :delete %>
+      <% if current_user.forem_admin %>
+          | <%= link_to "Administrate", forem.admin_root_url %>
+      <% end %>
+    <% else %>
+      <%= link_to "Sign up", main_app.new_user_registration_path %>
+      | <%= link_to "Sign in", main_app.new_user_session_path %>
+    <% end %>
+  </nav>
+</header>
+```
 
 You will note, however, that if you try to access the Administration page with a new user, you will be denied access. This is because your user does not have the `forem_admin` flag set. You can change this in the console.
 
@@ -55,7 +61,9 @@ And you're done! Yaaay!
 
 When using Rails route helpers in your application layout, or in customised forem views, you need to make it clear that they are main app links.
 
-    link_to "Sign out", main_app.sign_out_path
+```ruby
+link_to "Sign out", main_app.sign_out_path
+```
 
 Otherwise you will get errors resembling:
   
@@ -63,13 +71,17 @@ Otherwise you will get errors resembling:
 
 Conversely to access forem paths you would use:
 
-    link_to "Discussion", forem.root_path
+```ruby
+link_to "Discussion", forem.root_path
+```
 
 ## Theming
 
 You may also want to include the basic theme (which you can then fork and alter as you see fit)
 
-    gem 'forem-theme-base', :git => "git://github.com/radar/forem-theme-base.git"
+```ruby
+gem 'forem-theme-base', :github => 'radar/forem-theme-base'
+```
 
 Run `bundle install` to install these gems.
 
@@ -79,7 +91,9 @@ If you're choosing to use a theme then you will have to put this line inside you
 
 Alternatively, require the stylesheet using `stylesheet_link_tag`:
 
-    <%= stylesheet_link_tag "forem/{theme}/style" %>
+```erb
+<%= stylesheet_link_tag "forem/{theme}/style" %>
+```
 
 This will require you to have the Asset Pipeline feature *enabled* within your application, which is the default for Rails 3.1 applications.
 
