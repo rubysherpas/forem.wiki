@@ -16,7 +16,7 @@ Override the following methods corresponding to each permission inside the your 
 - can\_read\_forem\_forums?
 - can\_read\_forem\_forum?(forum)
 - can\_create\_forem\_topics?(forum)
-- can\_read\_forem\_topic?(forum)
+- can\_read\_forem\_topic?(topic)
 - can\_reply\_to\_forem\_topic?(topic)
 - can\_edit\_forem\_posts?(forum)
 
