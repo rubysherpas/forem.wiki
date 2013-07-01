@@ -10,7 +10,7 @@ Set `Forem.user_class` in `config/initializers/forem.rb` or any initializer file
 
 ### Customizing Permissions
 
-Override the following methods corresponding to each permission inside the your user class.
+Override the following methods corresponding to each permission inside your user class.
 
 - can\_read\_forem\_category?(category)
 - can\_read\_forem\_forums?
