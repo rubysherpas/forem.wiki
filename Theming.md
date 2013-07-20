@@ -36,4 +36,4 @@ This line will include the `app/assets/stylesheets/forem/base/style.css` file fr
 
 If you'd rather just outright include the CSS file use `stylesheet_link_tag`, you may use the following line, replacing {theme} as above:
 
-<%= stylesheet_link_tag "forem/{theme}" %>
+    <%= stylesheet_link_tag "forem/{theme}" %>
