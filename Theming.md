@@ -5,13 +5,9 @@
 
 Here are some other themes you can use:
 
-Blue links, black headers:
+Bootstrap:
 
-    gem 'forem-theme-twist', :git => "git://github.com/radar/forem-theme-twist.git"
-
-Brown links, orange headers and posts body:
-
-    gem 'forem-theme-orange', :git => "git://github.com/radar/forem-theme-orange.git"
+    gem 'forem-bootstrap', :github => "radar/forem-bootstrap"
 
 ## Building your own theme
 
@@ -34,28 +30,10 @@ The `forem` gem must first be required so that the `Forem` module is loaded and 
 
 To then apply the styling of this theme to your application you can place this line in your CSS file (be sure to replace {theme} with the name of the theme you are using, like 'base'):
 
-    *= require "forem/{theme}/style"
+    *= require "forem/{theme}"
 
 This line will include the `app/assets/stylesheets/forem/base/style.css` file from the gem, which should either be a manifest file containing requires for other stylesheets so that Sprockets can read them, or a stylesheet itself. Sprockets will process this.
 
 If you'd rather just outright include the CSS file use `stylesheet_link_tag`, you may use the following line, replacing {theme} as above:
 
-<%= stylesheet_link_tag "forem/{theme}/style" %>
-
-Important: the themes may interfere with your site's CSS, such as changing the font-family and font-color. If you'd rather not have this, you can take a theme as your base and use its CSS yourself. For example, here is the CSS for the "twist" theme:
-
-[https://github.com/radar/forem-theme-twist/blob/master/app/assets/stylesheets/forem/twist/style.css.scss](https://github.com/radar/forem-theme-twist/blob/master/app/assets/stylesheets/forem/twist/style.css.scss)
-
-## Mobile Compatibility
-
-[[http://github.com/radar/forem-theme-base]] includes an iPhone-compatible stylesheet that can be added on to provide a modicum of compatibility for mobile users. Follow the instructions above to include the base theme's `style.css` file, but additionally, add either:
-
-    *= require "forem/{theme}/iphone"
-
-in your CSS file, or
-
-```erb
-<%= stylesheet_link_tag "forem/base/iphone" %>
-```
-
-in your layout file as above.
+<%= stylesheet_link_tag "forem/{theme}" %>
