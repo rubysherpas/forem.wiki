@@ -2,10 +2,14 @@
 
 ## Available themes
 
-
 Here are some other themes you can use:
 
-Bootstrap:
+* [Forem-theme-base](https://github.com/radar/forem-theme-base)
+* [Forem-theme-orange](https://github.com/radar/forem-theme-orange)
+* [Forem-theme-twist](https://github.com/radar/forem-theme-twist)
+* [Forem-Bootstrap](https://github.com/radar/forem-bootstrap)
+
+If you want to use Forem-Boostrap, add this line to Gemfile:
 
     gem 'forem-bootstrap', :github => "radar/forem-bootstrap"
 
