@@ -2,8 +2,6 @@
 
 ## Available themes
 
-Here are list of Forem themes available:
-
 * [Forem-theme-base](https://github.com/radar/forem-theme-base)
 * [Forem-theme-orange](https://github.com/radar/forem-theme-orange)
 * [Forem-theme-twist](https://github.com/radar/forem-theme-twist)
