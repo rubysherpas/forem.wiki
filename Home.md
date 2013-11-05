@@ -8,6 +8,6 @@ Here's what we've written about it so far:
 * [Features](https://github.com/radar/forem/wiki/Features)
 * [Formatters](https://github.com/radar/forem/wiki/Formatters)
 * [Installing](https://github.com/radar/forem/wiki/Installing---Upgrading)
-* [Integration with RefineryCMS](https://github.com/radar/forem/wiki/Integration-with-RefineryCMS)
+* [Integration with RefineryCMS](https://github.com/radar/forem/wiki/Integration-with-Refinery-CMS)
 * [Theming](https://github.com/radar/forem/wiki/Theming)
 * [Translations](https://github.com/radar/forem/wiki/Translations)
