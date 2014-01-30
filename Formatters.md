@@ -2,7 +2,7 @@ To change the post formatting behaviour, you may want to try these gems:
 
   * [Forem - Markdown (RDiscount) formatter](https://github.com/radar/forem-rdiscount)
   * [Forem - Markdown (Kramdown) formatter](https://github.com/phlipper/forem-kramdown)
-  * [Forem - GitHub Flavored Markdown (Redcarpet) formatter](https://github.com/Miniand/forem-gfm_formatter)
+  * [Forem - GitHub Flavored Markdown (Redcarpet) formatter](https://github.com/radar/forem-gfm_formatter)
   * [Forem - Textile formatter](https://github.com/radar/forem-textile_formatter)
   * [Forem - RedCarpet formatter](https://github.com/radar/forem-redcarpet)
 
