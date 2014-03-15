@@ -1,41 +1,56 @@
 # Theming
 
+Theming in Forem is made possible by the way that layouts are configured. By default, Forem will use the layout from `views/layouts/forem/default`. This can be changed by setting the `Forem.layout` configuration option within `config/initializers/forem.rb` to use something else, such as `Forem.layout = 'application'` if you want Forem to use your application's layout.
+
+Just remember to include Forem's assets within your layout!
+
+```erb
+<%= stylesheet_link_tag "forem" %>
+<%= javascript_include_tag "forem" %>
+```
+
+Otherwise the JS and CSS assets that Forem depends on might not be available.
+
 ## Available themes
 
-* [Forem-theme-base](https://github.com/radar/forem-theme-base)
-* [Forem-theme-orange](https://github.com/radar/forem-theme-orange)
-* [Forem-theme-twist](https://github.com/radar/forem-theme-twist)
+Forem currently only has one supported theme:
+
 * [Forem-Bootstrap](https://github.com/radar/forem-bootstrap)
+
+Forem uses Bootstrap classes internally, and so this this theme provides you with a perfect starting point. You may fork it and customize it as you see fit. 
 
 If you want to use Forem-Boostrap, add this line to Gemfile:
 
     gem 'forem-bootstrap', :github => "radar/forem-bootstrap"
 
+Then include this theme in your application's `vendor/assets/stylesheets/forem.css.scss` file:
+
+```scss
+/*
+*= require forem-bootstrap
+*/
+```
+
 ## Building your own theme
 
-Forem has support for theming built right in. To apply a theme to the forem engine you must first install a Forem theme gem such as [[http://github.com/radar/forem-theme-base]]. These gems must be set up like a Rails engine, like this:
+Forem has support for theming built right in. To apply a theme to the forem engine you must first install a Forem theme gem such as [[http://github.com/radar/forem-bootstrap]]. These gems must be set up like a Rails engine, like this:
 
 ```ruby
 require 'forem'
 module Forem
   module Theme
-    module Base
+    module Bootstrap
       class Engine < Rails::Engine
-        Forem.theme = :base
       end
     end
   end
 end
 ```
 
-The `forem` gem must first be required so that the `Forem` module is loaded and has a `theme=` method defined on it. By defining an engine like this, the hooks to the assets in this engine are created and so stylesheets, JavaScript files and images will be able to be included by either the forem engine itself or its host application.
+By defining an engine like this, the hooks to the assets in this engine are created and so stylesheets, JavaScript files and images will be able to be included by either the forem engine itself or its host application.
 
-To then apply the styling of this theme to your application you can place this line in your CSS file (be sure to replace {theme} with the name of the theme you are using, like 'base'):
+To then apply the styling of this theme to your application you can place this line in your Forem CSS file (vendor/assets/stylesheets/forem.css.scss)
 
-    *= require "forem/{theme}"
+    *= require "forem/bootstrap"
 
-This line will include the `app/assets/stylesheets/forem/base/style.css` file from the gem, which should either be a manifest file containing requires for other stylesheets so that Sprockets can read them, or a stylesheet itself. Sprockets will process this.
-
-If you'd rather just outright include the CSS file use `stylesheet_link_tag`, you may use the following line, replacing {theme} as above:
-
-    <%= stylesheet_link_tag "forem/{theme}" %>
+This line will include the `app/assets/stylesheets/forem/bootstrap.css` file from the gem, which should either be a manifest file containing requires for other stylesheets so that Sprockets can read them, or a stylesheet itself. Sprockets will process this.
