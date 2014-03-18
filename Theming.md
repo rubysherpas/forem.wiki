@@ -1,5 +1,3 @@
-# Theming
-
 Theming in Forem is made possible by the way that layouts are configured. By default, Forem will use the layout from `views/layouts/forem/default`. This can be changed by setting the `Forem.layout` configuration option within `config/initializers/forem.rb` to use something else, such as `Forem.layout = 'application'` if you want Forem to use your application's layout.
 
 Just remember to include Forem's assets within your layout!
