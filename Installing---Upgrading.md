@@ -110,3 +110,7 @@ If you are version-locked, be sure to change the version number to the latest re
 2. Copy the new migrations over and run them.
 
 Run `bundle exec rake railties:install:migrations FROM=forem` and then `bundle exec rake db:migrate`. In some situations, this might not be necessary; however, this will not overwrite any files, so it is a safe operation to run.
+
+# Useful resources
+
+* [Forem – A Rails Forum Engine](http://www.sitepoint.com/forem-rails-forum-engine/) by [Ilya Bodrov](https://github.com/bodrovis) (covers installing and configuring Forem as well as some possible problems)
