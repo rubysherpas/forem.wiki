@@ -42,7 +42,7 @@ Because Forem is a Rails engine, it doesn't work like typical forums do, where y
     <% if user_signed_in? %>
       <%= link_to current_user.email, main_app.edit_user_registration_path %>
       | <%= link_to "Sign out", main_app.destroy_user_session_path, :method => :delete %>
-      <% if current_user.forem_admin %>
+      <% if current_user.forem_admin? %>
           | <%= link_to "Administrate", forem.admin_root_url %>
       <% end %>
     <% else %>
@@ -53,7 +53,7 @@ Because Forem is a Rails engine, it doesn't work like typical forums do, where y
 </header>
 ```
 
-You will note, however, that if you try to access the Administration page with a new user, you will be denied access. This is because your user does not have the `forem_admin` flag set. You can change this in the console.
+You will note, however, that if you try to access the Administration page with a new user, you will be denied access. This is because your user does not have the `forem_admin?` flag set. You can change this in the console.
 
 And you're done! Yaaay!
 
